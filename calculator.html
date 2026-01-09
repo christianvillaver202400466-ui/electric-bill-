@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Electric Bill Calculator</title>
+    <link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+
+<div class="calculator-container">
+    <h2>Electric Bill Calculator</h2>
+
+    <label>Billing Month</label>
+    <input id="month" type="text" placeholder="e.g. October 2024">
+
+    <label>Power Consumption (kWh)</label>
+    <input id="kwh" type="number" placeholder="e.g. 450">
+
+    <label>Cost per kWh ($)</label>
+    <input id="rate" type="number" step="0.01" placeholder="e.g. 0.12">
+
+    <button onclick="calculateBill()">Calculate Bill</button>
+
+    <div id="result"></div>
+</div>
+
+<script src="calculator.js"></script>
+</body>
+</html>

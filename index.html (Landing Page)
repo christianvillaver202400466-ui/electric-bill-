@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PowerCalc</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo">⚡</div>
+        <h2>PowerCalc</h2>
+        <h3>Calculate & Track Your Electric Bills</h3>
+
+        <p class="description">
+            Take control of your electricity costs. Calculate bills in real-time, save your history,
+            and monitor your energy consumption effortlessly.
+        </p>
+
+        <button class="btn-primary" onclick="goToLogin()">Get Started</button>
+        <button class="btn-secondary" onclick="goToLogin()">Login</button>
+
+        <div class="features">
+            <div class="feature-box">
+                <strong>Real-time Results</strong>
+                <p>Get instant calculations based on your consumption and rates.</p>
+            </div>
+
+            <div class="feature-box">
+                <strong>Track History</strong>
+                <p>Save and review your monthly bills to monitor trends.</p>
+            </div>
+
+            <div class="feature-box">
+                <strong>Secure Account</strong>
+                <p>Your data is protected with strong security.</p>
+            </div>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>

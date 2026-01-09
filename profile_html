@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Profile - PowerCalc</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Profile</h2>
+
+    <div class="info-box">
+        <strong>John Doe</strong><br>
+        christiN@gmail.com
+    </div>
+
+    <div class="section-title">Personal Information</div>
+    <p><strong>Full Name:</strong> John Doe</p>
+    <p><strong>Email:</strong> christiN@gmail.com</p>
+    <p><strong>Phone:</strong> +1 (555) 123-4567</p>
+    <p><strong>Address:</strong> 123 Main Street, New York, NY 10001</p>
+
+    <button class="btn" onclick="alert('Redirect to change password page')">
+        Change Password
+    </button>
+
+    <hr>
+
+    <h2>Bill Results</h2>
+    <p><strong>Total Spent:</strong> $191.20</p>
+    <p><strong>Highest Bill:</strong> $74.80 (July 2024)</p>
+
+    <div class="section-title">Bill History</div>
+    <div id="billList">
+        <div class="bill-item" id="bill1">
+            <strong>September 2024</strong> — $54.00<br>
+            Consumption: 450 kWh @ $0.12/kWh<br>
+            <button class="delete-btn" onclick="deleteBill('bill1')">Delete</button>
+        </div>
+
+        <div class="bill-item" id="bill2">
+            <strong>August 2024</strong> — $62.40<br>
+            Consumption: 520 kWh @ $0.12/kWh<br>
+            <button class="delete-btn" onclick="deleteBill('bill2')">Delete</button>
+        </div>
+
+        <div class="bill-item" id="bill3">
+            <strong>July 2024</strong> — $74.80<br>
+            Consumption: 600 kWh @ $0.12/kWh<br>
+            <button class="delete-btn" onclick="deleteBill('bill3')">Delete</button>
+        </div>
+    </div>
+</div>
+
+<script src="profile.js"></script>
+
+</body>
+</html>
